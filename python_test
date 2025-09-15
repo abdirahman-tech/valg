@@ -1,0 +1,95 @@
+import random  # stemmer random partier
+from datetime import datetime
+
+# Lager variabler for hvert parti
+Ap = 0
+Høyre = 0
+FrP = 0
+Venstre = 0
+SV = 0
+Sp = 0
+MDG = 0
+antall_stemmer = 0
+
+partier = ["Ap", "Høyre", "FrP", "Venstre", "SV", "Sp", "MDG"]
+
+# Funksjon for å stemme selv
+def stemme_valg():
+    global Ap, Høyre, FrP, Venstre, SV, Sp, MDG, antall_stemmer
+    stemme = input("Hva vil du stemme på? ")
+    if stemme == "Ap": Ap += 1
+    if stemme == "Høyre": Høyre += 1
+    if stemme == "FrP": FrP += 1
+    if stemme == "Venstre": Venstre += 1
+    if stemme == "SV": SV += 1
+    if stemme == "Sp": Sp += 1
+    if stemme == "MDG": MDG += 1
+    antall_stemmer += 1
+    lagre_log()  # logg hver gang en manuell stemme legges inn
+
+# Funksjon der personer stemmer random
+def simuler_valg(n):
+    global Ap, Høyre, FrP, Venstre, SV, Sp, MDG, antall_stemmer
+    for _ in range(n):
+        stemme = random.choice(partier)
+        if stemme == "Ap": Ap += 1
+        if stemme == "Høyre": Høyre += 1
+        if stemme == "FrP": FrP += 1
+        if stemme == "Venstre": Venstre += 1
+        if stemme == "SV": SV += 1
+        if stemme == "Sp": Sp += 1
+        if stemme == "MDG": MDG += 1
+        antall_stemmer += 1
+
+# Funksjon som viser stemmer først, deretter prosent, og vinner
+def vis_resultat():
+    stemmer = {"Ap": Ap, "Høyre": Høyre, "FrP": FrP, "Venstre": Venstre,
+               "SV": SV, "Sp": Sp, "MDG": MDG}
+    
+    #  viser alle stemmer
+    print("Stemmer:")
+    for p, s in stemmer.items():
+        print(f"{p}: {s}")
+    
+    # Deretter viser vi alle prosenter
+    print("\nProsent:")
+    for p, s in stemmer.items():
+        prosent = round(s/antall_stemmer*100) if antall_stemmer > 0 else 0
+        print(f"{p}: {prosent}%")
+    
+    # viser vi vinneren
+    vinner = max(stemmer, key=stemmer.get) if antall_stemmer > 0 else ""
+    print("\nVinner:", vinner)
+
+# Ny funksjon: lagrer resultatet som CSV i valgresultat.txt (overfører/erstatter)
+def lagre_resultat_csv(filnavn="valgresultat.txt"):
+    stemmer = {"Ap": Ap, "Høyre": Høyre, "FrP": FrP, "Venstre": Venstre,
+               "SV": SV, "Sp": Sp, "MDG": MDG}
+    with open(filnavn, "w", encoding="utf-8") as f:
+        f.write("Parti,Stemmer,Prosent\n")
+        for p, s in stemmer.items():
+            prosent = round(s/antall_stemmer*100) if antall_stemmer > 0 else 0
+            f.write(f"{p},{s},{prosent}\n")
+        vinner = max(stemmer, key=stemmer.get) if antall_stemmer > 0 else ""
+        f.write(f"Vinner,{vinner}\n")
+
+# Ny funksjon: legg til timestampet logg-oppføring (append) hver gang
+def lagre_log(filnavn="valgresultat.txt"):
+    stemmer = {"Ap": Ap, "Høyre": Høyre, "FrP": FrP, "Venstre": Venstre,
+               "SV": SV, "Sp": Sp, "MDG": MDG}
+    now = datetime.now().isoformat(sep=' ', timespec='seconds')
+    total = antall_stemmer
+    with open(filnavn, "a", encoding="utf-8") as f:
+        f.write(f"--- Logg {now} ---\n")
+        f.write(f"Totale stemmer: {total}\n")
+        for p, s in stemmer.items():
+            prosent = round(s/total*100) if total > 0 else 0
+            f.write(f"{p}: {s} ({prosent}%)\n")
+        vinner = max(stemmer, key=stemmer.get) if total > 0 else ""
+        f.write(f"Vinner: {vinner}\n\n")
+
+# Kjører simulering, viser resultat og lagrer til fil
+simuler_valg(50)
+vis_resultat()
+lagre_log()  # legger til en logg-oppføring uten å overskrive tidligere
+

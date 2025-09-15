@@ -1,0 +1,220 @@
+--- Logg 2025-09-15 11:24:20 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 7 (14%)
+FrP: 5 (10%)
+Venstre: 6 (12%)
+SV: 5 (10%)
+Sp: 10 (20%)
+MDG: 10 (20%)
+Vinner: Sp
+
+--- Logg 2025-09-15 11:24:20 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 4 (8%)
+FrP: 6 (12%)
+Venstre: 7 (14%)
+SV: 9 (18%)
+Sp: 7 (14%)
+MDG: 10 (20%)
+Vinner: MDG
+
+--- Logg 2025-09-15 11:24:21 ---
+Totale stemmer: 50
+Ap: 10 (20%)
+Høyre: 7 (14%)
+FrP: 9 (18%)
+Venstre: 8 (16%)
+SV: 7 (14%)
+Sp: 5 (10%)
+MDG: 4 (8%)
+Vinner: Ap
+
+--- Logg 2025-09-15 11:24:21 ---
+Totale stemmer: 50
+Ap: 5 (10%)
+Høyre: 12 (24%)
+FrP: 9 (18%)
+Venstre: 6 (12%)
+SV: 6 (12%)
+Sp: 7 (14%)
+MDG: 5 (10%)
+Vinner: Høyre
+
+--- Logg 2025-09-15 11:24:21 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 8 (16%)
+FrP: 1 (2%)
+Venstre: 14 (28%)
+SV: 7 (14%)
+Sp: 7 (14%)
+MDG: 6 (12%)
+Vinner: Venstre
+
+--- Logg 2025-09-15 11:24:58 ---
+Totale stemmer: 50
+Ap: 9 (18%)
+Høyre: 2 (4%)
+FrP: 6 (12%)
+Venstre: 9 (18%)
+SV: 6 (12%)
+Sp: 7 (14%)
+MDG: 11 (22%)
+Vinner: MDG
+
+--- Logg 2025-09-15 11:25:05 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 6 (12%)
+FrP: 11 (22%)
+Venstre: 7 (14%)
+SV: 8 (16%)
+Sp: 6 (12%)
+MDG: 5 (10%)
+Vinner: FrP
+
+--- Logg 2025-09-15 11:25:21 ---
+Totale stemmer: 50
+Ap: 8 (16%)
+Høyre: 7 (14%)
+FrP: 5 (10%)
+Venstre: 5 (10%)
+SV: 8 (16%)
+Sp: 8 (16%)
+MDG: 9 (18%)
+Vinner: MDG
+
+--- Logg 2025-09-15 11:25:21 ---
+Totale stemmer: 50
+Ap: 6 (12%)
+Høyre: 8 (16%)
+FrP: 9 (18%)
+Venstre: 7 (14%)
+SV: 9 (18%)
+Sp: 3 (6%)
+MDG: 8 (16%)
+Vinner: FrP
+
+--- Logg 2025-09-15 11:25:21 ---
+Totale stemmer: 50
+Ap: 4 (8%)
+Høyre: 4 (8%)
+FrP: 7 (14%)
+Venstre: 8 (16%)
+SV: 8 (16%)
+Sp: 10 (20%)
+MDG: 9 (18%)
+Vinner: Sp
+
+--- Logg 2025-09-15 11:25:27 ---
+Totale stemmer: 50
+Ap: 10 (20%)
+Høyre: 5 (10%)
+FrP: 10 (20%)
+Venstre: 8 (16%)
+SV: 2 (4%)
+Sp: 10 (20%)
+MDG: 5 (10%)
+Vinner: Ap
+
+--- Logg 2025-09-15 11:25:53 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 10 (20%)
+FrP: 4 (8%)
+Venstre: 8 (16%)
+SV: 10 (20%)
+Sp: 6 (12%)
+MDG: 5 (10%)
+Vinner: Høyre
+
+--- Logg 2025-09-15 11:25:57 ---
+Totale stemmer: 50
+Ap: 9 (18%)
+Høyre: 6 (12%)
+FrP: 6 (12%)
+Venstre: 9 (18%)
+SV: 9 (18%)
+Sp: 4 (8%)
+MDG: 7 (14%)
+Vinner: Ap
+
+--- Logg 2025-09-15 11:25:58 ---
+Totale stemmer: 50
+Ap: 10 (20%)
+Høyre: 9 (18%)
+FrP: 3 (6%)
+Venstre: 4 (8%)
+SV: 5 (10%)
+Sp: 11 (22%)
+MDG: 8 (16%)
+Vinner: Sp
+
+--- Logg 2025-09-15 11:25:58 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 7 (14%)
+FrP: 9 (18%)
+Venstre: 2 (4%)
+SV: 8 (16%)
+Sp: 9 (18%)
+MDG: 8 (16%)
+Vinner: FrP
+
+--- Logg 2025-09-15 11:26:01 ---
+Totale stemmer: 50
+Ap: 9 (18%)
+Høyre: 9 (18%)
+FrP: 5 (10%)
+Venstre: 7 (14%)
+SV: 4 (8%)
+Sp: 7 (14%)
+MDG: 9 (18%)
+Vinner: Ap
+
+--- Logg 2025-09-15 11:26:28 ---
+Totale stemmer: 50
+Ap: 8 (16%)
+Høyre: 9 (18%)
+FrP: 8 (16%)
+Venstre: 6 (12%)
+SV: 7 (14%)
+Sp: 5 (10%)
+MDG: 7 (14%)
+Vinner: Høyre
+
+--- Logg 2025-09-15 11:26:30 ---
+Totale stemmer: 50
+Ap: 8 (16%)
+Høyre: 5 (10%)
+FrP: 10 (20%)
+Venstre: 6 (12%)
+SV: 6 (12%)
+Sp: 7 (14%)
+MDG: 8 (16%)
+Vinner: FrP
+
+--- Logg 2025-09-15 11:26:30 ---
+Totale stemmer: 50
+Ap: 7 (14%)
+Høyre: 10 (20%)
+FrP: 9 (18%)
+Venstre: 5 (10%)
+SV: 8 (16%)
+Sp: 6 (12%)
+MDG: 5 (10%)
+Vinner: Høyre
+
+--- Logg 2025-09-15 11:26:30 ---
+Totale stemmer: 50
+Ap: 5 (10%)
+Høyre: 7 (14%)
+FrP: 6 (12%)
+Venstre: 7 (14%)
+SV: 7 (14%)
+Sp: 7 (14%)
+MDG: 11 (22%)
+Vinner: MDG
+
